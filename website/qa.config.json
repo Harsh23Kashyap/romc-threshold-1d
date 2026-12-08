@@ -1,0 +1,15 @@
+{
+  "base": "/",
+  "readySelector": "#app[data-ready]",
+  "retrySelector": "#retry",
+  "errorSelector": "#error",
+  "storageKeys": ["romc-elfi-threshold-prefs"],
+  "steps": [
+    {"name": "choose seed 7", "actions": [{"select": ["#seed", "7"]}], "expect": [{"text": ["#compare h3", "Seed 7"]}, {"count": [".card", 2]}]},
+    {"name": "next seed", "actions": [{"click": "#next"}], "expect": [{"text": ["#compare h3", "Seed 8"]}]},
+    {"name": "open reproduction", "actions": [{"click": "details:nth-of-type(2) summary"}], "expect": [{"visible": "details:nth-of-type(2) .body p"}]}
+  ],
+  "motion": {"reducedExpect": [{"hidden": "#play"}], "play": "#play", "pausedExpect": [{"text": ["#playstate", "paused"]}]},
+  "export": {"trigger": "#export", "checker": "python3 website/tools/check_export.py {file}"},
+  "minTabStops": 6
+}

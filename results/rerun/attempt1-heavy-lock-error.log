@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/runpy.py", line 197, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/runpy.py", line 87, in _run_code
+    exec(code, run_globals)
+  File "<toolkit>/prt/__main__.py", line 166, in <module>
+    sys.exit(main())
+  File "<toolkit>/prt/__main__.py", line 128, in main
+    gate = open(f"{ROOT}/cache/.heavy.lock", "w")
+FileNotFoundError: [Errno 2] No such file or directory: '<HOME-override>/<root>/cache/.heavy.lock'
+exit 1

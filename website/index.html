@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <meta name="color-scheme" content="dark">
+  <title>ROMC in ELFI: what a lower threshold does to the 1D posterior</title>
+  <meta name="description" content="An independent rerun of the 1D ROMC example in ELFI and a test of a lower acceptance threshold, with a seed inspector.">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead">
+    <p class="kicker">Independent study of Robust Optimisation Monte Carlo in ELFI</p>
+  </header>
+  <main id="main">
+    <section class="lead" aria-labelledby="q">
+      <div class="lead-text">
+        <h1 id="q">Does a lower ROMC threshold bring the posterior closer to the truth?</h1>
+        <p class="sub">ROMC turns likelihood-free inference into many small optimisation problems and keeps a box of parameters around each solution that lands within a distance threshold, eps, of the observed data. The paper shows this on a 1D example with a known posterior. We reran that example, then lowered eps.</p>
+
+        <h2>The paper's 1D example, at its setting eps 0.75</h2>
+        <p>The paper reports a Jensen-Shannon value of 0.035 between ROMC and the exact posterior. Our run at the same settings gave 0.0276, with the same 19300 samples and an ESS ratio of 0.839: within tolerance on 8 of 9 reported items.</p>
+
+        <h2>Our test: lowering the threshold from eps 0.75 to eps 0.25</h2>
+        <p class="finding">The posterior moved further from the truth, not closer. The mean paired change in JS distance was <strong class="fig">+0.0562</strong> (95% interval 0.0537 to 0.0587), and 0 of 24 seeds improved.</p>
+        <p>Control beside it, same 24 seeds: mean JS distance 0.0301 at eps 0.75 and 0.0863 at eps 0.25. The clean rerun did not match under the registered rule; see the rerun section.</p>
+        <p class="action"><a href="#inspector">Inspect one seed at both thresholds</a></p>
+      </div>
+      <figure class="chart-panel" aria-labelledby="chart-cap">
+        <div id="chart" class="chart"></div>
+        <figcaption id="chart-cap">Threshold rungs. Each grey line is one of 24 seeds, drawn from its JS distance to the exact posterior at eps 0.75 to its distance at eps 0.25. The selected seed is drawn in teal. The dashed amber rung is the analytic ABC target, 0.0358 at eps 0.75 and 0.0128 at eps 0.25.</figcaption>
+      </figure>
+    </section>
+
+    <p id="status" role="status" aria-live="polite" aria-busy="true">Loading saved results</p>
+    <div id="error" hidden>
+      <p>The saved results could not be loaded, so the chart and the seed inspector are empty. The text above does not depend on them.</p>
+      <button id="retry" type="button">Retry</button>
+    </div>
+
+    <section id="inspector" class="inspector" aria-labelledby="insp-h">
+      <h2 id="insp-h">Seed inspector: one seed at both thresholds</h2>
+      <p class="muted">Pick a seed from the sealed run. Each seed is one fresh ROMC fit per threshold. Values come from the validated results file, unrounded in the export.</p>
+      <div id="app" hidden></div>
+    </section>
+
+    <section class="details" aria-label="Details">
+      <details>
+        <summary>What the paper set out to do</summary>
+        <div class="body">
+          <p>Gkolemis, Gutmann and Pesonen describe an implementation of ROMC inside ELFI, a Python library for likelihood-free inference, built so that its parts (the optimiser, the region builder, the sampler) can be swapped. The 1D example has a tractable posterior, so the ROMC estimate can be scored against the truth.</p>
+          <p>The method in plain terms: draw many nuisance seeds; for each, solve a deterministic optimisation for the parameter that brings the simulated data closest to the observation; keep the solutions within eps; build a box around each kept solution; sample inside the boxes with importance weights.</p>
+        </div>
+      </details>
+      <details>
+        <summary>Reproduction at the paper's setting, eps 0.75</summary>
+        <div class="body">
+          <p>Label: actual local execution, one run. Within tolerance on 8 of 9 items: 19300 samples, JS distance 0.0276 against 0.035 reported, ESS ratio 0.839.</p>
+          <p>The ninth item is a difference in setup that we have not traced. The normalised posterior at 0 was 0.3345 against 0.289 reported, while the unnormalised value agreed (59.2 against 58.8). Since the unnormalised value agrees, the difference sits in the normalisation step and not in the regions. We ran a newer ELFI release on a different Python and operating system than the paper.</p>
+        </div>
+      </details>
+      <details>
+        <summary>Extension: the threshold test, eps 0.75 against eps 0.25</summary>
+        <div class="body">
+          <p>Hypothesis, registered before the run: lowering eps to 0.25 brings the ROMC posterior closer to the exact posterior. Result: reversed. Mean paired difference +0.0562, 95% interval 0.0537 to 0.0587, 0 of 24 seeds improved. The clean rerun did not match.</p>
+          <p>Mechanism check. ROMC targets an ABC posterior, which sits at JS distance 0.0358 from the truth at eps 0.75 and 0.0128 at eps 0.25. The ROMC estimate was closer to that target than to the truth in 0 of 24 seeds at eps 0.75 and 0 of 24 at eps 0.25, where the protocol expected at least 18 of 24. The clean rerun did not match. Mean kept regions fell from 403.3 at eps 0.75 to 345.6 at eps 0.25. Why the estimate moves away from both the truth and its target is not traced.</p>
+        </div>
+      </details>
+      <details>
+        <summary>Clean rerun</summary>
+        <div class="body">
+          <p>Label: clean rerun. The clean rerun did not match: JS fields fell outside the 1e-6 rule in 124 of 144 checks, largest difference 0.000318. The primary endpoint was 0.05616 against 0.05618 in the first run and the verdict was the same. Region counts matched exactly in 48 of 48 rows.</p>
+        </div>
+      </details>
+      <details>
+        <summary>Methods and limits</summary>
+        <div class="body">
+          <ul>
+            <li>One 1D example, two thresholds, 24 seeds, ELFI defaults otherwise.</li>
+            <li>JS distances are computed on the evaluation grid that ELFI's compute_divergence uses, not on posterior samples.</li>
+            <li>The analytic ABC target is computed by a separately implemented local validation, which also recomputed every reported number.</li>
+            <li>Unrun: MA2 Table 1 is unrun because its settings are not stated in the paper.</li>
+          </ul>
+        </div>
+      </details>
+      <details>
+        <summary>Evidence</summary>
+        <div class="body">
+          <ul class="evidence" id="evidence-list"></ul>
+          <p class="muted">Every figure on this page comes from the study's claims file; seed rows come from the sealed results file that the independent validator hashed.</p>
+        </div>
+      </details>
+      <details>
+        <summary>Sources and licenses</summary>
+        <div class="body">
+          <ul>
+            <li>Paper: Gkolemis, Gutmann, Pesonen, "An Extendable Python Implementation of Robust Optimisation Monte Carlo", <a href="https://arxiv.org/abs/2309.10612">arXiv</a>.</li>
+            <li>Code: <a href="https://github.com/elfi-dev/elfi">ELFI</a>, BSD 3-Clause license, at the commit pinned in the study's environment folder.</li>
+            <li>Design review used the unslop signs list by Damir Sokolovsky, CC BY 4.0.</li>
+          </ul>
+        </div>
+      </details>
+    </section>
+  </main>
+  <footer>
+    <p>Built by Harsh Kashyap.</p>
+    <p>An independent study of "An Extendable Python Implementation of Robust Optimisation Monte Carlo"; not affiliated with or endorsed by its authors.</p>
+  </footer>
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>

@@ -1,0 +1,233 @@
+{
+ "validator": "validate/validate_extension.py",
+ "label": "separately implemented local validation",
+ "inputs": {
+  "results/extension/per-seed.jsonl": "90904fe5d2eda63ea4fc1e664e86f12812da0f8d77e324443ba4368fcf39ef39",
+  "results/extension/progress.jsonl": "3a5f461d55979358c0fe4413a71fc882d537f93f9a047698fd9a378ca25de3d0",
+  "results/extension/analysis.json": "5cd9a3aedf99e9bf26334e7b397c5432cc6efd4e585896f6e13ffe8c91c358c4",
+  "results/freeze.json": "1646a9a0d1fa16850bf08541372115c1d103224ff8cac15176f69f0c7970986d"
+ },
+ "passed": true,
+ "checks": [
+  {
+   "name": "row count 48 = 24 seeds x 2 eps",
+   "ok": true,
+   "detail": "48 rows"
+  },
+  {
+   "name": "seed and eps membership is exactly the cohort",
+   "ok": true,
+   "detail": "48 distinct (seed, eps) pairs"
+  },
+  {
+   "name": "row order matches the runner loop",
+   "ok": true,
+   "detail": "seed ascending, eps 0.75 then 0.25"
+  },
+  {
+   "name": "progress log order matches the raw rows",
+   "ok": true,
+   "detail": "48 progress rows"
+  },
+  {
+   "name": "n1 is 500 on every row",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "no row carries an error",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "JS divergence equals distance squared",
+   "ok": true,
+   "detail": "max abs error 0.000e+00"
+  },
+  {
+   "name": "JS distances in [0, sqrt(ln 2)]",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "region counts are positive integers at most n1",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "posterior at 0 is positive and finite",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "recomputed n_seeds matches analysis.json",
+   "ok": true,
+   "detail": "recomputed 24, reported 24"
+  },
+  {
+   "name": "recomputed mean_paired_diff matches analysis.json",
+   "ok": true,
+   "detail": "recomputed 0.056182072803981874, reported 0.056182072803981874"
+  },
+  {
+   "name": "recomputed ci95 low matches analysis.json",
+   "ok": true,
+   "detail": "recomputed 0.05367464164311647, reported 0.05367464164311647"
+  },
+  {
+   "name": "recomputed ci95 high matches analysis.json",
+   "ok": true,
+   "detail": "recomputed 0.058689503964847275, reported 0.058689503964847275"
+  },
+  {
+   "name": "recomputed control mean JS matches analysis.json",
+   "ok": true,
+   "detail": "recomputed 0.030101714422311257, reported 0.030101714422311257"
+  },
+  {
+   "name": "recomputed treatment mean JS matches analysis.json",
+   "ok": true,
+   "detail": "recomputed 0.08628378722629314, reported 0.08628378722629314"
+  },
+  {
+   "name": "recomputed seeds improved matches analysis.json",
+   "ok": true,
+   "detail": "recomputed 0, reported 0"
+  },
+  {
+   "name": "recomputed mechanism count eps 0.75 matches analysis.json",
+   "ok": true,
+   "detail": "recomputed 0, reported 0"
+  },
+  {
+   "name": "recomputed mechanism count eps 0.25 matches analysis.json",
+   "ok": true,
+   "detail": "recomputed 0, reported 0"
+  },
+  {
+   "name": "recomputed mean regions eps 0.75 matches analysis.json",
+   "ok": true,
+   "detail": "recomputed 403.3333333333333, reported 403.3333333333333"
+  },
+  {
+   "name": "recomputed mean regions eps 0.25 matches analysis.json",
+   "ok": true,
+   "detail": "recomputed 345.625, reported 345.625"
+  },
+  {
+   "name": "recomputed verdict matches analysis.json",
+   "ok": true,
+   "detail": "recomputed reversed, reported reversed"
+  },
+  {
+   "name": "sealed file unchanged: PROTOCOL.md",
+   "ok": true,
+   "detail": "f02f5902d1ff5932a23d828aaeeab307a9bc1b0788eba217502d7a63e9cd51d0"
+  },
+  {
+   "name": "sealed file unchanged: environment/pyproject.toml",
+   "ok": true,
+   "detail": "1036d39760439f40cbdda687dcf1467d2f3488728f64e4e8369e3bd0a044628e"
+  },
+  {
+   "name": "sealed file unchanged: environment/uv.lock",
+   "ok": true,
+   "detail": "ad3981d2cbec4ebf307d34c0765dbe56be59a4bd0852eb2ae425c3b58ca3662a"
+  },
+  {
+   "name": "sealed file unchanged: scripts/analyze.py",
+   "ok": true,
+   "detail": "fb1f0ad203f7cd2aa9507ed00ff9dad2ff1cbe3cbfaffd6640b0916e12b56499"
+  },
+  {
+   "name": "sealed file unchanged: scripts/run_extension.py",
+   "ok": true,
+   "detail": "4ba36c07735dd23a457199f962bc56f31a94659d48448c06692a8284402e2d97"
+  },
+  {
+   "name": "sealed file unchanged: src/romc1d.py",
+   "ok": true,
+   "detail": "0a9447e7ff17ff38099b86645ec45c3881c5595610c0dd34ff7c5ec23e7776f2"
+  },
+  {
+   "name": "sealed file unchanged: tests/test_study.py",
+   "ok": true,
+   "detail": "a1bc443a23c13cb4d59dc66045db1ae3f39c41295a06c30e77f0593d9d8a2754"
+  },
+  {
+   "name": "evaluation grid has 50 points over [-2.5, 2.5]",
+   "ok": true,
+   "detail": "50"
+  },
+  {
+   "name": "analytic JS(ABC target, exact) at eps 0.75 matches PROTOCOL.md",
+   "ok": true,
+   "detail": "recomputed 0.035773, stated 0.0358"
+  },
+  {
+   "name": "analytic JS(ABC target, exact) at eps 0.25 matches PROTOCOL.md",
+   "ok": true,
+   "detail": "recomputed 0.012835, stated 0.0128"
+  }
+ ],
+ "corruption_tests": [
+  {
+   "name": "reorder: swap the first two seeds' control rows",
+   "rejected": true,
+   "detail": "row order matches the runner loop; progress log order matches the raw rows"
+  },
+  {
+   "name": "score change: +0.01 to one JS distance",
+   "rejected": true,
+   "detail": "JS divergence equals distance squared; recomputed mean_paired_diff matches analysis.json; recomputed ci95 low matches analysis.json"
+  },
+  {
+   "name": "score change kept self-consistent with its divergence",
+   "rejected": true,
+   "detail": "recomputed mean_paired_diff matches analysis.json; recomputed ci95 low matches analysis.json; recomputed ci95 high matches analysis.json"
+  },
+  {
+   "name": "membership change: drop seed 24",
+   "rejected": true,
+   "detail": "row count 48 = 24 seeds x 2 eps; seed and eps membership is exactly the cohort; row order matches the runner loop"
+  },
+  {
+   "name": "membership change: seed 24 relabelled 25 in rows and progress",
+   "rejected": true,
+   "detail": "seed and eps membership is exactly the cohort; row order matches the runner loop"
+  },
+  {
+   "name": "label flip: swap eps labels of seed 1",
+   "rejected": true,
+   "detail": "row order matches the runner loop; progress log order matches the raw rows; recomputed mean_paired_diff matches analysis.json"
+  },
+  {
+   "name": "region count change: +1 on one row",
+   "rejected": true,
+   "detail": "recomputed mean regions eps 0.25 matches analysis.json"
+  }
+ ],
+ "recomputed": {
+  "primary_endpoint": 0.056182072803981874,
+  "n_seeds": 24,
+  "mean_paired_diff": 0.056182072803981874,
+  "ci95": [
+   0.05367464164311647,
+   0.058689503964847275
+  ],
+  "verdict": "reversed",
+  "seeds_improved": 0,
+  "seeds_worsened": 24,
+  "control_mean_js": 0.030101714422311257,
+  "treatment_mean_js": 0.08628378722629314,
+  "mechanism": {
+   "0.75": 0,
+   "0.25": 0
+  },
+  "mean_regions": {
+   "0.75": 403.3333333333333,
+   "0.25": 345.625
+  }
+ },
+ "scope": "recomputes from per-seed.jsonl; does not re-run ROMC (PROTOCOL.md, Validation scope)"
+}

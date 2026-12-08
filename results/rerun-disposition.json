@@ -1,0 +1,15 @@
+{
+ "disposition": "non-match reported",
+ "record": "results/rerun.json",
+ "affected_claims": [
+  "primary-endpoint-mean-paired-js-difference",
+  "per-threshold-mean-js",
+  "mechanism-check-closer-to-abc-target"
+ ],
+ "unaffected": [
+  "region counts (n_regions 48 of 48 exact)",
+  "unnormalised posterior at 0 (48 of 48 within 1e-6)"
+ ],
+ "summary": "Clean rerun of 48 of 48 fits exited 0. JS fields outside the 1e-6 rule in 124 of 144 field checks; largest absolute JS difference 0.000318. Region counts matched exactly in 48 of 48 rows. Normalised posterior at 0 differs in 29 of 48 rows while the unnormalised value matches in 48 of 48, which points at the normalisation step in ELFI's posterior.pdf, not traced. Primary endpoint on the rerun rows: mean paired difference 0.05616 against 0.05618 in the first run; 0 of 24 seeds improved in both, so the verdict (reversed) is the same.",
+ "retried": false
+}

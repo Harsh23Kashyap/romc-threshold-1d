@@ -1,0 +1,23 @@
+{
+ "n_seeds": 24,
+ "primary": {
+  "mean_paired_diff": 0.056182072803981874,
+  "ci95": [
+   0.05367464164311647,
+   0.058689503964847275
+  ],
+  "verdict": "reversed",
+  "margin": 0.005
+ },
+ "control_eps_0.75_mean_js": 0.030101714422311257,
+ "treatment_eps_0.25_mean_js": 0.08628378722629314,
+ "seeds_improved": 0,
+ "mechanism_seeds_closer_to_abc_target": {
+  "0.75": 0,
+  "0.25": 0
+ },
+ "mean_regions": {
+  "0.75": 403.3333333333333,
+  "0.25": 345.625
+ }
+}

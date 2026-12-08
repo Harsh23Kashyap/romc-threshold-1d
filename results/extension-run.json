@@ -1,0 +1,15 @@
+{
+ "ran": true,
+ "command": "cd ../../toolkit && python3 -m prt heavy -- python3 -c '<prt.integrity.run_with_receipt wrapper>' running ./environment/.venv/bin/python ./scripts/run_extension.py",
+ "started": "2026-12-05T23:16:39+0530",
+ "finished": "2026-12-05T23:40:58+0530",
+ "exit_code": 0,
+ "outputs": [
+  "results/extension/per-seed.jsonl",
+  "results/extension/progress.jsonl",
+  "results/extension/analysis.json",
+  "results/extension-receipts/receipt-extension.json.gz",
+  "results/extension-receipts/run-wrapper.log"
+ ],
+ "receipts": 1
+}

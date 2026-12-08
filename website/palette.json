@@ -1,0 +1,70 @@
+{
+ "pairs": [
+  {
+   "name": "body text on page",
+   "fg": "#e6ece9",
+   "bg": "#111b1b",
+   "kind": "text"
+  },
+  {
+   "name": "muted text on page",
+   "fg": "#a7b6b1",
+   "bg": "#111b1b",
+   "kind": "text"
+  },
+  {
+   "name": "accent text on page",
+   "fg": "#1eadad",
+   "bg": "#111b1b",
+   "kind": "text"
+  },
+  {
+   "name": "body text on panel",
+   "fg": "#e6ece9",
+   "bg": "#182525",
+   "kind": "text"
+  },
+  {
+   "name": "muted text on panel",
+   "fg": "#a7b6b1",
+   "bg": "#182525",
+   "kind": "text"
+  },
+  {
+   "name": "accent mark on panel",
+   "fg": "#1eadad",
+   "bg": "#182525",
+   "kind": "ui"
+  },
+  {
+   "name": "other seed lines on panel",
+   "fg": "#6f817c",
+   "bg": "#182525",
+   "kind": "ui"
+  },
+  {
+   "name": "target line on panel",
+   "fg": "#d9b46a",
+   "bg": "#182525",
+   "kind": "ui"
+  },
+  {
+   "name": "focus ring on page",
+   "fg": "#f2d48a",
+   "bg": "#111b1b",
+   "kind": "ui"
+  },
+  {
+   "name": "button text on accent",
+   "fg": "#0b1414",
+   "bg": "#1eadad",
+   "kind": "text"
+  },
+  {
+   "name": "control border on page",
+   "fg": "#6f817c",
+   "bg": "#111b1b",
+   "kind": "ui"
+  }
+ ]
+}

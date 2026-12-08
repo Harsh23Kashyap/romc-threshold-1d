@@ -1,0 +1,29 @@
+{
+ "settings": {
+  "n1": 500,
+  "seed": 21,
+  "eps_filter": 0.75,
+  "n2": 50
+ },
+ "region": {
+  "n_regions": 386,
+  "js_distance_truth": 0.02755575925330601,
+  "js_divergence_truth": 0.0007593198680261598,
+  "js_distance_abc_eps": 0.061612581690292614,
+  "post_at_0": 0.3345262761348654,
+  "unnorm_post_at_0": 59.2,
+  "js_returned_by_compute_divergence": 0.02755575925330601,
+  "js_distance_prior_vs_truth": 0.19444914378739903
+ },
+ "samples": {
+  "n_samples": 19300,
+  "mean": -0.008657888039440348,
+  "e_theta_sq": 1.1133928200323235,
+  "q025": -1.9957815956006821,
+  "q975": 1.9818090330152769,
+  "ess": 16193.352581408986,
+  "note": "ROMC.sample does not forward its seed, so these values are not reproducible run to run"
+ },
+ "seconds_fit": 57.59,
+ "seconds_total": 67.16
+}

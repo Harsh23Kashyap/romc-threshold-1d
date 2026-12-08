@@ -1,0 +1,964 @@
+{
+ "label": "clean rerun",
+ "environment": "same locked venv from environment/uv.lock (no new build), env -i, PYTHONDONTWRITEBYTECODE=1, python -B, PYTHONNOUSERSITE=1, fresh HOME, XDG_CACHE_HOME and MPLCONFIGDIR under /tmp/s244rerun",
+ "commands": [
+  "cd ../../toolkit && python3 -m prt heavy -- /usr/bin/env -i HOME=/tmp/s244rerun PATH=/usr/bin:/bin PYTHONDONTWRITEBYTECODE=1 PYTHONNOUSERSITE=1 XDG_CACHE_HOME=/tmp/s244rerun/cache MPLCONFIGDIR=/tmp/s244rerun/mpl environment/.venv/bin/python -B scripts/rerun_clean.py",
+  "python3 validate/compare_rerun.py"
+ ],
+ "compared": [
+  "per-seed.jsonl[*].seed",
+  "per-seed.jsonl[*].eps",
+  "per-seed.jsonl[*].n1",
+  "per-seed.jsonl[*].n_regions",
+  "per-seed.jsonl[*].js_distance_truth",
+  "per-seed.jsonl[*].js_divergence_truth",
+  "per-seed.jsonl[*].js_distance_abc_eps"
+ ],
+ "excluded_fields": [
+  "timings"
+ ],
+ "tolerances": {
+  "seed": "exact",
+  "eps": "exact",
+  "n1": "exact",
+  "n_regions": "exact",
+  "js_distance_truth": 1e-06,
+  "js_divergence_truth": 1e-06,
+  "js_distance_abc_eps": 1e-06
+ },
+ "rows": {
+  "first": 48,
+  "rerun": 48
+ },
+ "max_abs_js_difference": 0.00031776162675486996,
+ "also_checked_not_in_protocol_rule": {
+  "fields": [
+   "post_at_0",
+   "unnorm_post_at_0"
+  ],
+  "tolerance": 1e-06,
+  "differences": [
+   {
+    "row": 0,
+    "field": "post_at_0",
+    "first": 0.3279373368146215,
+    "rerun": 0.3279944289693594
+   },
+   {
+    "row": 1,
+    "field": "post_at_0",
+    "first": 0.3627717391304348,
+    "rerun": 0.36289500509684
+   },
+   {
+    "row": 2,
+    "field": "post_at_0",
+    "first": 0.3297157622739018,
+    "rerun": 0.3296589734757148
+   },
+   {
+    "row": 3,
+    "field": "post_at_0",
+    "first": 0.38850346878097125,
+    "rerun": 0.38863185723727695
+   },
+   {
+    "row": 6,
+    "field": "post_at_0",
+    "first": 0.3318485523385301,
+    "rerun": 0.3319717786854809
+   },
+   {
+    "row": 7,
+    "field": "post_at_0",
+    "first": 0.3926812104152006,
+    "rerun": 0.3925430882870208
+   },
+   {
+    "row": 8,
+    "field": "post_at_0",
+    "first": 0.3528126706717642,
+    "rerun": 0.35274845285766304
+   },
+   {
+    "row": 9,
+    "field": "post_at_0",
+    "first": 0.40914117213416873,
+    "rerun": 0.4089904200442151
+   },
+   {
+    "row": 10,
+    "field": "post_at_0",
+    "first": 0.35254109200831296,
+    "rerun": 0.3524744994333208
+   },
+   {
+    "row": 11,
+    "field": "post_at_0",
+    "first": 0.4237526352775826,
+    "rerun": 0.4239015817223199
+   },
+   {
+    "row": 12,
+    "field": "post_at_0",
+    "first": 0.3452743902439024,
+    "rerun": 0.34520861116403123
+   },
+   {
+    "row": 13,
+    "field": "post_at_0",
+    "first": 0.39732300105671003,
+    "rerun": 0.3974630021141648
+   },
+   {
+    "row": 14,
+    "field": "post_at_0",
+    "first": 0.3273534307379324,
+    "rerun": 0.3268698060941828
+   },
+   {
+    "row": 15,
+    "field": "post_at_0",
+    "first": 0.37869019341703436,
+    "rerun": 0.3783050847457628
+   },
+   {
+    "row": 16,
+    "field": "post_at_0",
+    "first": 0.3277591973244148,
+    "rerun": 0.3278201077866568
+   },
+   {
+    "row": 18,
+    "field": "post_at_0",
+    "first": 0.3494517346755347,
+    "rerun": 0.3493889288281811
+   },
+   {
+    "row": 19,
+    "field": "post_at_0",
+    "first": 0.4033444816053512,
+    "rerun": 0.403479424556708
+   },
+   {
+    "row": 20,
+    "field": "post_at_0",
+    "first": 0.33442622950819667,
+    "rerun": 0.33436532507739936
+   },
+   {
+    "row": 21,
+    "field": "post_at_0",
+    "first": 0.4006644518272426,
+    "rerun": 0.40079760717846463
+   },
+   {
+    "row": 23,
+    "field": "post_at_0",
+    "first": 0.3944773175542406,
+    "rerun": 0.39460703715882933
+   },
+   {
+    "row": 25,
+    "field": "post_at_0",
+    "first": 0.40227958431109617,
+    "rerun": 0.40214477211796246
+   },
+   {
+    "row": 28,
+    "field": "post_at_0",
+    "first": 0.34318398474737843,
+    "rerun": 0.3432494279176202
+   },
+   {
+    "row": 37,
+    "field": "post_at_0",
+    "first": 0.40909090909090917,
+    "rerun": 0.40894568690095856
+   },
+   {
+    "row": 38,
+    "field": "post_at_0",
+    "first": 0.33068362480127184,
+    "rerun": 0.3307420494699647
+   },
+   {
+    "row": 39,
+    "field": "post_at_0",
+    "first": 0.37941473259334013,
+    "rerun": 0.3800539083557952
+   },
+   {
+    "row": 41,
+    "field": "post_at_0",
+    "first": 0.39898807372605716,
+    "rerun": 0.3991323210412148
+   },
+   {
+    "row": 44,
+    "field": "post_at_0",
+    "first": 0.34687156970362243,
+    "rerun": 0.3474436503573392
+   },
+   {
+    "row": 45,
+    "field": "post_at_0",
+    "first": 0.39888618169161166,
+    "rerun": 0.39874739039665974
+   },
+   {
+    "row": 46,
+    "field": "post_at_0",
+    "first": 0.32582781456953636,
+    "rerun": 0.32588947766843296
+   }
+  ]
+ },
+ "matched": false,
+ "differences": [
+  {
+   "row": 0,
+   "field": "js_distance_truth",
+   "first": 0.032189137206722576,
+   "rerun": 0.032128646888071884
+  },
+  {
+   "row": 0,
+   "field": "js_divergence_truth",
+   "first": 0.0010361405541132118,
+   "rerun": 0.0010322499508584112
+  },
+  {
+   "row": 0,
+   "field": "js_distance_abc_eps",
+   "first": 0.06011787790586587,
+   "rerun": 0.060120610748733795
+  },
+  {
+   "row": 1,
+   "field": "js_distance_truth",
+   "first": 0.07575076161410566,
+   "rerun": 0.07571546677518413
+  },
+  {
+   "row": 1,
+   "field": "js_divergence_truth",
+   "first": 0.005738177885117063,
+   "rerun": 0.005732831908984013
+  },
+  {
+   "row": 1,
+   "field": "js_distance_abc_eps",
+   "first": 0.08629290611689189,
+   "rerun": 0.08625639273452186
+  },
+  {
+   "row": 2,
+   "field": "js_distance_truth",
+   "first": 0.027982134861747825,
+   "rerun": 0.02797154433569576
+  },
+  {
+   "row": 2,
+   "field": "js_distance_abc_eps",
+   "first": 0.06174964578353125,
+   "rerun": 0.061742648300824626
+  },
+  {
+   "row": 4,
+   "field": "js_distance_truth",
+   "first": 0.030812742088761343,
+   "rerun": 0.030798567681071264
+  },
+  {
+   "row": 5,
+   "field": "js_distance_truth",
+   "first": 0.08744699357828199,
+   "rerun": 0.08749070742381956
+  },
+  {
+   "row": 5,
+   "field": "js_divergence_truth",
+   "first": 0.007646976685880092,
+   "rerun": 0.007654623885520396
+  },
+  {
+   "row": 5,
+   "field": "js_distance_abc_eps",
+   "first": 0.09847730606793885,
+   "rerun": 0.09852054584667917
+  },
+  {
+   "row": 7,
+   "field": "js_distance_truth",
+   "first": 0.08519571166833807,
+   "rerun": 0.08498231843059897
+  },
+  {
+   "row": 7,
+   "field": "js_divergence_truth",
+   "first": 0.007258309286674596,
+   "rerun": 0.007221994445839722
+  },
+  {
+   "row": 7,
+   "field": "js_distance_abc_eps",
+   "first": 0.09483369924432662,
+   "rerun": 0.09463530062556692
+  },
+  {
+   "row": 8,
+   "field": "js_distance_truth",
+   "first": 0.042936258346446377,
+   "rerun": 0.042978797318760496
+  },
+  {
+   "row": 8,
+   "field": "js_divergence_truth",
+   "first": 0.0018435222807927862,
+   "rerun": 0.0018471770189670944
+  },
+  {
+   "row": 8,
+   "field": "js_distance_abc_eps",
+   "first": 0.07604790268004308,
+   "rerun": 0.07609212809084473
+  },
+  {
+   "row": 9,
+   "field": "js_distance_truth",
+   "first": 0.09525138809895477,
+   "rerun": 0.09521150310985828
+  },
+  {
+   "row": 9,
+   "field": "js_divergence_truth",
+   "first": 0.009072826934777702,
+   "rerun": 0.009065230324438553
+  },
+  {
+   "row": 9,
+   "field": "js_distance_abc_eps",
+   "first": 0.10657556031295945,
+   "rerun": 0.10653551383740516
+  },
+  {
+   "row": 10,
+   "field": "js_distance_truth",
+   "first": 0.03817765557712498,
+   "rerun": 0.038101018012167476
+  },
+  {
+   "row": 10,
+   "field": "js_divergence_truth",
+   "first": 0.001457533385365582,
+   "rerun": 0.0014516875735635104
+  },
+  {
+   "row": 10,
+   "field": "js_distance_abc_eps",
+   "first": 0.07100052339963356,
+   "rerun": 0.0709251389583218
+  },
+  {
+   "row": 11,
+   "field": "js_distance_truth",
+   "first": 0.10143074227957753,
+   "rerun": 0.10148840737126542
+  },
+  {
+   "row": 11,
+   "field": "js_divergence_truth",
+   "first": 0.010288195479386078,
+   "rerun": 0.010299896830755922
+  },
+  {
+   "row": 11,
+   "field": "js_distance_abc_eps",
+   "first": 0.11093013405678903,
+   "rerun": 0.11098678362626734
+  },
+  {
+   "row": 12,
+   "field": "js_distance_truth",
+   "first": 0.04087005725395209,
+   "rerun": 0.04095188847852626
+  },
+  {
+   "row": 12,
+   "field": "js_divergence_truth",
+   "first": 0.001670361579941322,
+   "rerun": 0.0016770571699576517
+  },
+  {
+   "row": 12,
+   "field": "js_distance_abc_eps",
+   "first": 0.07193993418236733,
+   "rerun": 0.0720207397716455
+  },
+  {
+   "row": 13,
+   "field": "js_distance_truth",
+   "first": 0.09488105089885093,
+   "rerun": 0.09488762822665847
+  },
+  {
+   "row": 13,
+   "field": "js_divergence_truth",
+   "first": 0.009002413819670341,
+   "rerun": 0.009003661990480553
+  },
+  {
+   "row": 13,
+   "field": "js_distance_abc_eps",
+   "first": 0.10440621847296642,
+   "rerun": 0.10441223617321108
+  },
+  {
+   "row": 14,
+   "field": "js_distance_truth",
+   "first": 0.016790464877952795,
+   "rerun": 0.01690437853522528
+  },
+  {
+   "row": 14,
+   "field": "js_divergence_truth",
+   "first": 0.00028191971081776635,
+   "rerun": 0.00028575801366218515
+  },
+  {
+   "row": 14,
+   "field": "js_distance_abc_eps",
+   "first": 0.050459062858266825,
+   "rerun": 0.05043722533720556
+  },
+  {
+   "row": 15,
+   "field": "js_distance_truth",
+   "first": 0.07655930276471308,
+   "rerun": 0.07652291906576046
+  },
+  {
+   "row": 15,
+   "field": "js_divergence_truth",
+   "first": 0.005861326839819004,
+   "rerun": 0.005855757142344926
+  },
+  {
+   "row": 15,
+   "field": "js_distance_abc_eps",
+   "first": 0.08501692885992065,
+   "rerun": 0.08498138897451313
+  },
+  {
+   "row": 16,
+   "field": "js_distance_truth",
+   "first": 0.01959202186207566,
+   "rerun": 0.019587222063795675
+  },
+  {
+   "row": 16,
+   "field": "js_distance_abc_eps",
+   "first": 0.05287376723775116,
+   "rerun": 0.05287205158326735
+  },
+  {
+   "row": 17,
+   "field": "js_distance_truth",
+   "first": 0.06761195229059301,
+   "rerun": 0.06754646735003889
+  },
+  {
+   "row": 17,
+   "field": "js_divergence_truth",
+   "first": 0.004571376092545426,
+   "rerun": 0.004562525251469869
+  },
+  {
+   "row": 17,
+   "field": "js_distance_abc_eps",
+   "first": 0.07892264562004522,
+   "rerun": 0.07886031709374933
+  },
+  {
+   "row": 18,
+   "field": "js_distance_truth",
+   "first": 0.03875083448574857,
+   "rerun": 0.03877883763292834
+  },
+  {
+   "row": 18,
+   "field": "js_divergence_truth",
+   "first": 0.0015016271733418807,
+   "rerun": 0.001503798248161019
+  },
+  {
+   "row": 18,
+   "field": "js_distance_abc_eps",
+   "first": 0.07255966893097934,
+   "rerun": 0.07258609190180906
+  },
+  {
+   "row": 19,
+   "field": "js_distance_truth",
+   "first": 0.09680584116481873,
+   "rerun": 0.09686026925445411
+  },
+  {
+   "row": 19,
+   "field": "js_divergence_truth",
+   "first": 0.009371370883628112,
+   "rerun": 0.009381911760045348
+  },
+  {
+   "row": 19,
+   "field": "js_distance_abc_eps",
+   "first": 0.10675656038643234,
+   "rerun": 0.10680987796135641
+  },
+  {
+   "row": 20,
+   "field": "js_distance_truth",
+   "first": 0.027394736884293967,
+   "rerun": 0.02744760036538217
+  },
+  {
+   "row": 20,
+   "field": "js_divergence_truth",
+   "first": 0.0007504716089596963,
+   "rerun": 0.0007533707658177275
+  },
+  {
+   "row": 20,
+   "field": "js_distance_abc_eps",
+   "first": 0.061420353639277565,
+   "rerun": 0.06146390076456996
+  },
+  {
+   "row": 21,
+   "field": "js_distance_truth",
+   "first": 0.09275527769725983,
+   "rerun": 0.09286775611595811
+  },
+  {
+   "row": 21,
+   "field": "js_divergence_truth",
+   "first": 0.008603541540695786,
+   "rerun": 0.008624420126013076
+  },
+  {
+   "row": 21,
+   "field": "js_distance_abc_eps",
+   "first": 0.10170989443385653,
+   "rerun": 0.10182102452600121
+  },
+  {
+   "row": 22,
+   "field": "js_distance_truth",
+   "first": 0.02045959723821681,
+   "rerun": 0.020486936398919936
+  },
+  {
+   "row": 22,
+   "field": "js_divergence_truth",
+   "first": 0.00041859511915004894,
+   "rerun": 0.00041971456301339053
+  },
+  {
+   "row": 22,
+   "field": "js_distance_abc_eps",
+   "first": 0.053651167460938114,
+   "rerun": 0.05367664583278281
+  },
+  {
+   "row": 23,
+   "field": "js_distance_truth",
+   "first": 0.0810832589077844,
+   "rerun": 0.08101065410366841
+  },
+  {
+   "row": 23,
+   "field": "js_divergence_truth",
+   "first": 0.006574494875106797,
+   "rerun": 0.006562726078304207
+  },
+  {
+   "row": 23,
+   "field": "js_distance_abc_eps",
+   "first": 0.08976148038687098,
+   "rerun": 0.08969585944691359
+  },
+  {
+   "row": 24,
+   "field": "js_distance_truth",
+   "first": 0.03236213819480415,
+   "rerun": 0.03232147156839248
+  },
+  {
+   "row": 24,
+   "field": "js_divergence_truth",
+   "first": 0.0010473079885396017,
+   "rerun": 0.0010446775243464037
+  },
+  {
+   "row": 24,
+   "field": "js_distance_abc_eps",
+   "first": 0.0655877070206132,
+   "rerun": 0.06556216342513217
+  },
+  {
+   "row": 25,
+   "field": "js_distance_truth",
+   "first": 0.08792862832674572,
+   "rerun": 0.08786900558602578
+  },
+  {
+   "row": 25,
+   "field": "js_divergence_truth",
+   "first": 0.00773144367942299,
+   "rerun": 0.00772096214267703
+  },
+  {
+   "row": 25,
+   "field": "js_distance_abc_eps",
+   "first": 0.09769302232670304,
+   "rerun": 0.09763493669329378
+  },
+  {
+   "row": 26,
+   "field": "js_distance_truth",
+   "first": 0.030615745217595178,
+   "rerun": 0.030568014843745002
+  },
+  {
+   "row": 26,
+   "field": "js_divergence_truth",
+   "first": 0.000937323855228702,
+   "rerun": 0.0009344035314874147
+  },
+  {
+   "row": 26,
+   "field": "js_distance_abc_eps",
+   "first": 0.06459621153372415,
+   "rerun": 0.06455001157071577
+  },
+  {
+   "row": 27,
+   "field": "js_distance_truth",
+   "first": 0.08380390837360237,
+   "rerun": 0.08380556098063682
+  },
+  {
+   "row": 27,
+   "field": "js_distance_abc_eps",
+   "first": 0.09410984659962812,
+   "rerun": 0.0941112988831861
+  },
+  {
+   "row": 28,
+   "field": "js_distance_truth",
+   "first": 0.03690034808360347,
+   "rerun": 0.036870955168934266
+  },
+  {
+   "row": 28,
+   "field": "js_divergence_truth",
+   "first": 0.0013616356886910984,
+   "rerun": 0.0013594673350695605
+  },
+  {
+   "row": 28,
+   "field": "js_distance_abc_eps",
+   "first": 0.0710429762622481,
+   "rerun": 0.07101617992485626
+  },
+  {
+   "row": 29,
+   "field": "js_distance_truth",
+   "first": 0.10196959433302619,
+   "rerun": 0.10191255397355937
+  },
+  {
+   "row": 29,
+   "field": "js_divergence_truth",
+   "first": 0.010397798168441927,
+   "rerun": 0.010386168657413652
+  },
+  {
+   "row": 29,
+   "field": "js_distance_abc_eps",
+   "first": 0.11175954904724571,
+   "rerun": 0.11170856613231885
+  },
+  {
+   "row": 30,
+   "field": "js_distance_truth",
+   "first": 0.011566232547763514,
+   "rerun": 0.011578165085121994
+  },
+  {
+   "row": 30,
+   "field": "js_distance_abc_eps",
+   "first": 0.04323374363976779,
+   "rerun": 0.04327706103415208
+  },
+  {
+   "row": 31,
+   "field": "js_distance_truth",
+   "first": 0.0611463221065769,
+   "rerun": 0.06120908709637292
+  },
+  {
+   "row": 31,
+   "field": "js_divergence_truth",
+   "first": 0.003738872707161255,
+   "rerun": 0.0037465523431713657
+  },
+  {
+   "row": 31,
+   "field": "js_distance_abc_eps",
+   "first": 0.07143436449909815,
+   "rerun": 0.0714947464871579
+  },
+  {
+   "row": 32,
+   "field": "js_distance_truth",
+   "first": 0.040572746738002353,
+   "rerun": 0.04061378927857792
+  },
+  {
+   "row": 32,
+   "field": "js_divergence_truth",
+   "first": 0.0016461477778660805,
+   "rerun": 0.0016494798795647309
+  },
+  {
+   "row": 32,
+   "field": "js_distance_abc_eps",
+   "first": 0.07431931918128017,
+   "rerun": 0.07436112532851906
+  },
+  {
+   "row": 33,
+   "field": "js_distance_truth",
+   "first": 0.10156391163183083,
+   "rerun": 0.10151463915547919
+  },
+  {
+   "row": 33,
+   "field": "js_divergence_truth",
+   "first": 0.010315228145958342,
+   "rerun": 0.010305221962867149
+  },
+  {
+   "row": 33,
+   "field": "js_distance_abc_eps",
+   "first": 0.1117226247478699,
+   "rerun": 0.11167417349565913
+  },
+  {
+   "row": 34,
+   "field": "js_distance_truth",
+   "first": 0.039812617288183055,
+   "rerun": 0.03979083462680653
+  },
+  {
+   "row": 34,
+   "field": "js_divergence_truth",
+   "first": 0.0015850444953353323,
+   "rerun": 0.0015833105202978654
+  },
+  {
+   "row": 34,
+   "field": "js_distance_abc_eps",
+   "first": 0.07457614642272727,
+   "rerun": 0.07455428590873787
+  },
+  {
+   "row": 35,
+   "field": "js_distance_truth",
+   "first": 0.10219686855168823,
+   "rerun": 0.10210184753072207
+  },
+  {
+   "row": 35,
+   "field": "js_divergence_truth",
+   "first": 0.010444199941771043,
+   "rerun": 0.010424787269186817
+  },
+  {
+   "row": 35,
+   "field": "js_distance_abc_eps",
+   "first": 0.11280343105355896,
+   "rerun": 0.11271010610517966
+  },
+  {
+   "row": 37,
+   "field": "js_distance_truth",
+   "first": 0.08430055624457986,
+   "rerun": 0.08411008454267756
+  },
+  {
+   "row": 37,
+   "field": "js_divergence_truth",
+   "first": 0.0071065837831455715,
+   "rerun": 0.007074506321776366
+  },
+  {
+   "row": 37,
+   "field": "js_distance_abc_eps",
+   "first": 0.09438806576730134,
+   "rerun": 0.09420330056476489
+  },
+  {
+   "row": 38,
+   "field": "js_distance_truth",
+   "first": 0.01909748135614038,
+   "rerun": 0.01905231530032177
+  },
+  {
+   "row": 38,
+   "field": "js_divergence_truth",
+   "first": 0.00036471379414812943,
+   "rerun": 0.00036299071830287507
+  },
+  {
+   "row": 38,
+   "field": "js_distance_abc_eps",
+   "first": 0.05257013770491226,
+   "rerun": 0.0525232026065258
+  },
+  {
+   "row": 39,
+   "field": "js_distance_truth",
+   "first": 0.07204530360977983,
+   "rerun": 0.07204699341483485
+  },
+  {
+   "row": 39,
+   "field": "js_distance_abc_eps",
+   "first": 0.0820769311840734,
+   "rerun": 0.08205646955754102
+  },
+  {
+   "row": 40,
+   "field": "js_distance_truth",
+   "first": 0.02755920038123676,
+   "rerun": 0.02758540400986743
+  },
+  {
+   "row": 40,
+   "field": "js_divergence_truth",
+   "first": 0.0007595095256531603,
+   "rerun": 0.0007609545143876101
+  },
+  {
+   "row": 40,
+   "field": "js_distance_abc_eps",
+   "first": 0.06161406608370049,
+   "rerun": 0.06165829989384095
+  },
+  {
+   "row": 41,
+   "field": "js_distance_truth",
+   "first": 0.07984973351713419,
+   "rerun": 0.07985798556877383
+  },
+  {
+   "row": 41,
+   "field": "js_divergence_truth",
+   "first": 0.006375979942757343,
+   "rerun": 0.0063772978591024885
+  },
+  {
+   "row": 41,
+   "field": "js_distance_abc_eps",
+   "first": 0.09022296910503166,
+   "rerun": 0.09023019304432837
+  },
+  {
+   "row": 42,
+   "field": "js_distance_truth",
+   "first": 0.03289178932075601,
+   "rerun": 0.03284491884239217
+  },
+  {
+   "row": 42,
+   "field": "js_divergence_truth",
+   "first": 0.001081869804720999,
+   "rerun": 0.0010787886937633283
+  },
+  {
+   "row": 42,
+   "field": "js_distance_abc_eps",
+   "first": 0.06681142505288015,
+   "rerun": 0.06675687694906839
+  },
+  {
+   "row": 44,
+   "field": "js_distance_truth",
+   "first": 0.036578705472380256,
+   "rerun": 0.036896467099135126
+  },
+  {
+   "row": 44,
+   "field": "js_divergence_truth",
+   "first": 0.0013380016940351413,
+   "rerun": 0.0013613492843975608
+  },
+  {
+   "row": 44,
+   "field": "js_distance_abc_eps",
+   "first": 0.07082433959849684,
+   "rerun": 0.07112663985057203
+  },
+  {
+   "row": 45,
+   "field": "js_distance_truth",
+   "first": 0.09509184864735173,
+   "rerun": 0.09527709609666737
+  },
+  {
+   "row": 45,
+   "field": "js_divergence_truth",
+   "first": 0.00904245967917085,
+   "rerun": 0.009077725040613589
+  },
+  {
+   "row": 45,
+   "field": "js_distance_abc_eps",
+   "first": 0.10536866539110445,
+   "rerun": 0.1055527632462742
+  },
+  {
+   "row": 46,
+   "field": "js_distance_truth",
+   "first": 0.015618267225246564,
+   "rerun": 0.015586878259720714
+  },
+  {
+   "row": 46,
+   "field": "js_distance_abc_eps",
+   "first": 0.048171824518343676,
+   "rerun": 0.04821434629909476
+  },
+  {
+   "row": 47,
+   "field": "js_distance_truth",
+   "first": 0.06660705912697588,
+   "rerun": 0.06666234318532081
+  },
+  {
+   "row": 47,
+   "field": "js_divergence_truth",
+   "first": 0.0044365003255444615,
+   "rerun": 0.0044438679989574886
+  },
+  {
+   "row": 47,
+   "field": "js_distance_abc_eps",
+   "first": 0.07632075633214325,
+   "rerun": 0.07637568905722363
+  }
+ ]
+}

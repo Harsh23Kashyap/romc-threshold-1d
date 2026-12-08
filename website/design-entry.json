@@ -1,0 +1,9 @@
+{
+ "slug": "romc-threshold-1d",
+ "institution": "University of Edinburgh",
+ "area": "machine learning: likelihood-free inference (optimisation Monte Carlo)",
+ "accent": "#1eadad",
+ "type_pairing": "Iowan Old Style headings / Gill Sans text / Menlo figures",
+ "archetype": "plotter-night split: question, the paper's 1D result and our threshold result beside a seed slope chart, one seed inspector below",
+ "signature": "threshold rungs: each seed drawn as a rung from its eps 0.75 distance to its eps 0.25 distance, with the analytic ABC target as a dashed amber rung beside it"
+}

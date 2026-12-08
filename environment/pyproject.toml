@@ -1,0 +1,15 @@
+[project]
+name = "romc-epsilon-study"
+version = "0.1.0"
+requires-python = "==3.12.*"
+dependencies = [
+  "elfi==0.8.8",
+  "gpy==1.13.2",
+  "numpy==1.26.4",
+  "scipy==1.12.0",
+  "matplotlib==3.8.4",
+  "pytest==8.3.5",
+]
+
+[tool.uv]
+package = false

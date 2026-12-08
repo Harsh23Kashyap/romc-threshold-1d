@@ -1,0 +1,450 @@
+{
+ "schema": 1,
+ "package_version": "1.0.0",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "Lowering the ROMC threshold from eps = 0.75 to eps = 0.25 moved the ROMC posterior further from the exact posterior: mean paired JS distance difference +0.0562, 95% interval [0.0537, 0.0587], 24 seeds, 0 of 24 improved. The clean rerun did not match.",
+   "display_values": [
+    "0.75",
+    "0.25",
+    "+0.0562",
+    "95%",
+    "0.0537",
+    "0.0587",
+    "24",
+    "0",
+    "24"
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "At eps = 0.75 the mean JS distance to the exact posterior was 0.0301; at eps = 0.25 it was 0.0863, over the same 24 seeds. The clean rerun did not match.",
+   "display_values": [
+    "0.75",
+    "0.0301",
+    "0.25",
+    "0.0863",
+    "24"
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "The analytic ABC target is at JS distance 0.0358 from the exact posterior at eps 0.75 and 0.0128 at eps 0.25.",
+   "display_values": [
+    "0.0358",
+    "0.75",
+    "0.0128",
+    "0.25"
+   ]
+  },
+  {
+   "id": "C4",
+   "text": "The ROMC posterior was closer to its analytic ABC target than to the exact posterior in 0 of 24 seeds at eps 0.75 and 0 of 24 at eps 0.25; the protocol expected at least 18 of 24. The clean rerun did not match.",
+   "display_values": [
+    "0",
+    "24",
+    "0.75",
+    "0",
+    "24",
+    "0.25",
+    "18",
+    "24"
+   ]
+  },
+  {
+   "id": "C5",
+   "text": "Mean kept regions fell from 403.3 at eps 0.75 to 345.6 at eps 0.25; region counts matched exactly in 48 of 48 rerun rows.",
+   "display_values": [
+    "403.3",
+    "0.75",
+    "345.6",
+    "0.25",
+    "48",
+    "48"
+   ]
+  },
+  {
+   "id": "C6",
+   "text": "At the paper's settings our baseline was within tolerance on 8 of 9 items: 19300 samples, JS distance 0.0276 against 0.035 reported, ESS ratio 0.839.",
+   "display_values": [
+    "8",
+    "9",
+    "19300",
+    "0.0276",
+    "0.035",
+    "0.839"
+   ]
+  },
+  {
+   "id": "C7",
+   "text": "The normalised posterior at 0 was 0.3345 against 0.289 reported, while the unnormalised value agreed (59.2 against 58.8), a difference in setup we have not traced.",
+   "display_values": [
+    "0",
+    "0.3345",
+    "0.289",
+    "59.2",
+    "58.8"
+   ]
+  },
+  {
+   "id": "C8",
+   "text": "The clean rerun did not match: JS fields outside the 1e-6 rule in 124 of 144 checks, largest difference 0.000318; the primary endpoint was 0.05616 against 0.05618 and the verdict was the same.",
+   "display_values": [
+    "1e-6",
+    "124",
+    "144",
+    "0.000318",
+    "0.05616",
+    "0.05618"
+   ]
+  },
+  {
+   "id": "C9",
+   "text": "MA2 Table 1 is unrun because its settings are not stated in the paper.",
+   "display_values": [
+    "2",
+    "1"
+   ]
+  }
+ ],
+ "seeds": [
+  {
+   "seed": 1,
+   "eps": 0.75,
+   "n_regions": 414,
+   "js_distance_truth": 0.032189137206722576,
+   "js_distance_abc_eps": 0.06011787790586587
+  },
+  {
+   "seed": 1,
+   "eps": 0.25,
+   "n_regions": 349,
+   "js_distance_truth": 0.07575076161410566,
+   "js_distance_abc_eps": 0.08629290611689189
+  },
+  {
+   "seed": 2,
+   "eps": 0.75,
+   "n_regions": 414,
+   "js_distance_truth": 0.027982134861747825,
+   "js_distance_abc_eps": 0.06174964578353125
+  },
+  {
+   "seed": 2,
+   "eps": 0.25,
+   "n_regions": 362,
+   "js_distance_truth": 0.08085645811855724,
+   "js_distance_abc_eps": 0.09171057005855118
+  },
+  {
+   "seed": 3,
+   "eps": 0.75,
+   "n_regions": 400,
+   "js_distance_truth": 0.030812742088761343,
+   "js_distance_abc_eps": 0.06391381896082222
+  },
+  {
+   "seed": 3,
+   "eps": 0.25,
+   "n_regions": 353,
+   "js_distance_truth": 0.08744699357828199,
+   "js_distance_abc_eps": 0.09847730606793885
+  },
+  {
+   "seed": 4,
+   "eps": 0.75,
+   "n_regions": 398,
+   "js_distance_truth": 0.028475507321521983,
+   "js_distance_abc_eps": 0.06237923547027581
+  },
+  {
+   "seed": 4,
+   "eps": 0.25,
+   "n_regions": 348,
+   "js_distance_truth": 0.08519571166833807,
+   "js_distance_abc_eps": 0.09483369924432662
+  },
+  {
+   "seed": 5,
+   "eps": 0.75,
+   "n_regions": 401,
+   "js_distance_truth": 0.042936258346446377,
+   "js_distance_abc_eps": 0.07604790268004308
+  },
+  {
+   "seed": 5,
+   "eps": 0.25,
+   "n_regions": 333,
+   "js_distance_truth": 0.09525138809895477,
+   "js_distance_abc_eps": 0.10657556031295945
+  },
+  {
+   "seed": 6,
+   "eps": 0.75,
+   "n_regions": 405,
+   "js_distance_truth": 0.03817765557712498,
+   "js_distance_abc_eps": 0.07100052339963356
+  },
+  {
+   "seed": 6,
+   "eps": 0.25,
+   "n_regions": 345,
+   "js_distance_truth": 0.10143074227957753,
+   "js_distance_abc_eps": 0.11093013405678903
+  },
+  {
+   "seed": 7,
+   "eps": 0.75,
+   "n_regions": 397,
+   "js_distance_truth": 0.04087005725395209,
+   "js_distance_abc_eps": 0.07193993418236733
+  },
+  {
+   "seed": 7,
+   "eps": 0.25,
+   "n_regions": 330,
+   "js_distance_truth": 0.09488105089885093,
+   "js_distance_abc_eps": 0.10440621847296642
+  },
+  {
+   "seed": 8,
+   "eps": 0.75,
+   "n_regions": 397,
+   "js_distance_truth": 0.016790464877952795,
+   "js_distance_abc_eps": 0.050459062858266825
+  },
+  {
+   "seed": 8,
+   "eps": 0.25,
+   "n_regions": 344,
+   "js_distance_truth": 0.07655930276471308,
+   "js_distance_abc_eps": 0.08501692885992065
+  },
+  {
+   "seed": 9,
+   "eps": 0.75,
+   "n_regions": 393,
+   "js_distance_truth": 0.01959202186207566,
+   "js_distance_abc_eps": 0.05287376723775116
+  },
+  {
+   "seed": 9,
+   "eps": 0.25,
+   "n_regions": 337,
+   "js_distance_truth": 0.06761195229059301,
+   "js_distance_abc_eps": 0.07892264562004522
+  },
+  {
+   "seed": 10,
+   "eps": 0.75,
+   "n_regions": 417,
+   "js_distance_truth": 0.03875083448574857,
+   "js_distance_abc_eps": 0.07255966893097934
+  },
+  {
+   "seed": 10,
+   "eps": 0.25,
+   "n_regions": 347,
+   "js_distance_truth": 0.09680584116481873,
+   "js_distance_abc_eps": 0.10675656038643234
+  },
+  {
+   "seed": 11,
+   "eps": 0.75,
+   "n_regions": 407,
+   "js_distance_truth": 0.027394736884293967,
+   "js_distance_abc_eps": 0.061420353639277565
+  },
+  {
+   "seed": 11,
+   "eps": 0.25,
+   "n_regions": 356,
+   "js_distance_truth": 0.09275527769725983,
+   "js_distance_abc_eps": 0.10170989443385653
+  },
+  {
+   "seed": 12,
+   "eps": 0.75,
+   "n_regions": 415,
+   "js_distance_truth": 0.02045959723821681,
+   "js_distance_abc_eps": 0.053651167460938114
+  },
+  {
+   "seed": 12,
+   "eps": 0.25,
+   "n_regions": 367,
+   "js_distance_truth": 0.0810832589077844,
+   "js_distance_abc_eps": 0.08976148038687098
+  },
+  {
+   "seed": 13,
+   "eps": 0.75,
+   "n_regions": 414,
+   "js_distance_truth": 0.03236213819480415,
+   "js_distance_abc_eps": 0.0655877070206132
+  },
+  {
+   "seed": 13,
+   "eps": 0.25,
+   "n_regions": 351,
+   "js_distance_truth": 0.08792862832674572,
+   "js_distance_abc_eps": 0.09769302232670304
+  },
+  {
+   "seed": 14,
+   "eps": 0.75,
+   "n_regions": 388,
+   "js_distance_truth": 0.030615745217595178,
+   "js_distance_abc_eps": 0.06459621153372415
+  },
+  {
+   "seed": 14,
+   "eps": 0.25,
+   "n_regions": 324,
+   "js_distance_truth": 0.08380390837360237,
+   "js_distance_abc_eps": 0.09410984659962812
+  },
+  {
+   "seed": 15,
+   "eps": 0.75,
+   "n_regions": 389,
+   "js_distance_truth": 0.03690034808360347,
+   "js_distance_abc_eps": 0.0710429762622481
+  },
+  {
+   "seed": 15,
+   "eps": 0.25,
+   "n_regions": 339,
+   "js_distance_truth": 0.10196959433302619,
+   "js_distance_abc_eps": 0.11175954904724571
+  },
+  {
+   "seed": 16,
+   "eps": 0.75,
+   "n_regions": 415,
+   "js_distance_truth": 0.011566232547763514,
+   "js_distance_abc_eps": 0.04323374363976779
+  },
+  {
+   "seed": 16,
+   "eps": 0.25,
+   "n_regions": 362,
+   "js_distance_truth": 0.0611463221065769,
+   "js_distance_abc_eps": 0.07143436449909815
+  },
+  {
+   "seed": 17,
+   "eps": 0.75,
+   "n_regions": 415,
+   "js_distance_truth": 0.040572746738002353,
+   "js_distance_abc_eps": 0.07431931918128017
+  },
+  {
+   "seed": 17,
+   "eps": 0.25,
+   "n_regions": 358,
+   "js_distance_truth": 0.10156391163183083,
+   "js_distance_abc_eps": 0.1117226247478699
+  },
+  {
+   "seed": 18,
+   "eps": 0.75,
+   "n_regions": 406,
+   "js_distance_truth": 0.039812617288183055,
+   "js_distance_abc_eps": 0.07457614642272727
+  },
+  {
+   "seed": 18,
+   "eps": 0.25,
+   "n_regions": 345,
+   "js_distance_truth": 0.10219686855168823,
+   "js_distance_abc_eps": 0.11280343105355896
+  },
+  {
+   "seed": 19,
+   "eps": 0.75,
+   "n_regions": 413,
+   "js_distance_truth": 0.034434726305193536,
+   "js_distance_abc_eps": 0.06736391406370482
+  },
+  {
+   "seed": 19,
+   "eps": 0.25,
+   "n_regions": 343,
+   "js_distance_truth": 0.08430055624457986,
+   "js_distance_abc_eps": 0.09438806576730134
+  },
+  {
+   "seed": 20,
+   "eps": 0.75,
+   "n_regions": 413,
+   "js_distance_truth": 0.01909748135614038,
+   "js_distance_abc_eps": 0.05257013770491226
+  },
+  {
+   "seed": 20,
+   "eps": 0.25,
+   "n_regions": 353,
+   "js_distance_truth": 0.07204530360977983,
+   "js_distance_abc_eps": 0.0820769311840734
+  },
+  {
+   "seed": 21,
+   "eps": 0.75,
+   "n_regions": 386,
+   "js_distance_truth": 0.02755920038123676,
+   "js_distance_abc_eps": 0.06161406608370049
+  },
+  {
+   "seed": 21,
+   "eps": 0.25,
+   "n_regions": 336,
+   "js_distance_truth": 0.07984973351713419,
+   "js_distance_abc_eps": 0.09022296910503166
+  },
+  {
+   "seed": 22,
+   "eps": 0.75,
+   "n_regions": 395,
+   "js_distance_truth": 0.03289178932075601,
+   "js_distance_abc_eps": 0.06681142505288015
+  },
+  {
+   "seed": 22,
+   "eps": 0.25,
+   "n_regions": 345,
+   "js_distance_truth": 0.09867841987990825,
+   "js_distance_abc_eps": 0.1083680955090411
+  },
+  {
+   "seed": 23,
+   "eps": 0.75,
+   "n_regions": 399,
+   "js_distance_truth": 0.036578705472380256,
+   "js_distance_abc_eps": 0.07082433959849684
+  },
+  {
+   "seed": 23,
+   "eps": 0.25,
+   "n_regions": 332,
+   "js_distance_truth": 0.09509184864735173,
+   "js_distance_abc_eps": 0.10536866539110445
+  },
+  {
+   "seed": 24,
+   "eps": 0.75,
+   "n_regions": 389,
+   "js_distance_truth": 0.015618267225246564,
+   "js_distance_abc_eps": 0.048171824518343676
+  },
+  {
+   "seed": 24,
+   "eps": 0.25,
+   "n_regions": 336,
+   "js_distance_truth": 0.06660705912697588,
+   "js_distance_abc_eps": 0.07632075633214325
+  }
+ ],
+ "data_sha256": "2dc3a2cc561b14ff5a6cd8eac680da7f74fffce322c1ed0b0b89ab0e527dc10b"
+}
