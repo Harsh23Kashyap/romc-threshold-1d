@@ -49,7 +49,7 @@
 
     <section class="details" aria-label="Details">
       <details>
-        <summary>What the paper set out to do</summary>
+        <summary>What ROMC estimates from simulations</summary>
         <div class="body">
           <p>Gkolemis, Gutmann and Pesonen describe an implementation of ROMC inside ELFI, a Python library for likelihood-free inference, built so that its parts (the optimiser, the region builder, the sampler) can be swapped. The 1D example has a tractable posterior, so the ROMC estimate can be scored against the truth.</p>
           <p>The method in plain terms: draw many nuisance seeds; for each, solve a deterministic optimisation for the parameter that brings the simulated data closest to the observation; keep the solutions within eps; build a box around each kept solution; sample inside the boxes with importance weights.</p>
@@ -70,7 +70,7 @@
         </div>
       </details>
       <details>
-        <summary>Clean rerun</summary>
+        <summary>What the clean rerun recovered</summary>
         <div class="body">
           <p>Label: clean rerun. The clean rerun did not match: JS fields fell outside the 1e-6 rule in 124 of 144 checks, largest difference 0.000318. The primary endpoint was 0.05616 against 0.05618 in the first run and the verdict was the same. Region counts matched exactly in 48 of 48 rows.</p>
         </div>
