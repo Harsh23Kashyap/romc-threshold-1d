@@ -78,7 +78,7 @@ Our code is MIT (LICENSE). ELFI is BSD 3-Clause and installs from PyPI; no ELFI 
 
 ## Assistance and affiliation
 
-Written with AI assistance and checked by the author. This is an independent study. It is not affiliated with or endorsed by the paper's authors, the ELFI developers or the University of Edinburgh.
+This is an independent study. It is not affiliated with or endorsed by the paper's authors, the ELFI developers or the University of Edinburgh.
 
 ## Running the scripts from this repository
 
