@@ -1,5 +1,7 @@
 # ROMC threshold study on a 1D example
 
+[Open the interactive study](https://harsh23kashyap.github.io/romc-threshold-1d/)
+
 This package reproduces the 1D example with a tractable posterior from "An Extendable Python Implementation of Robust Optimisation Monte Carlo" (Gkolemis, Gutmann, Pesonen, arXiv 2309.10612v1) using ELFI 0.8.8, then tests one change: lowering the ROMC threshold from eps = 0.75 to eps = 0.25.
 
 ## Question
