@@ -46,7 +46,7 @@ function drawChart(rows: Map<number, { hi: SeedRow; lo: SeedRow }>, targetHi: nu
   root.appendChild(svg("line", { x1: x1, x2: x1, y1: top - 8, y2: bottom, stroke: "rgba(230,236,233,0.18)" }));
   root.appendChild(svg("line", { x1: x0 - 8, x2: x1 + 8, y1: bottom, y2: bottom, stroke: "rgba(230,236,233,0.18)" }));
   for (const [label, x] of [["eps 0.75", x0], ["eps 0.25", x1]] as const) {
-    const t = svg("text", { x, y: H - 12, "text-anchor": "middle", "font-size": 13 });
+    const t = svg("text", { x, y: H - 12, "text-anchor": "middle", "font-size": 13, class: "threshold-label" });
     t.textContent = label;
     root.appendChild(t);
   }
@@ -71,7 +71,15 @@ function drawChart(rows: Map<number, { hi: SeedRow; lo: SeedRow }>, targetHi: nu
   const l2 = svg("text", { x: x1 + 10, y: y(s.lo.js_distance_truth) + 4, "font-size": 12, fill: "#e6ece9" });
   l2.textContent = fmt(s.lo.js_distance_truth);
   root.append(l1, l2);
-  chart.replaceChildren(root);
+  const key = el("div", { class: "phone-chart-key" });
+  key.append(
+    el("p", {}, "JS distance to the exact posterior. Zero is at the bottom."),
+    el("p", { class: "seed-key" },
+      `Highlighted seed ${selected}, from left to right: ${fmt(s.hi.js_distance_truth)} → ${fmt(s.lo.js_distance_truth)}`),
+    el("p", { class: "target-key" },
+      `Dashed ABC reference, from left to right: ${fmt(targetHi)} → ${fmt(targetLo)}`),
+  );
+  chart.replaceChildren(root, key);
 }
 
 function render(data: StudyData): void {

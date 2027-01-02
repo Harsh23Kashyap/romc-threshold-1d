@@ -58,3 +58,14 @@ footer p { margin: 4px auto 0; max-width: 1280px; }
 @media (max-width: 900px) { .lead { grid-template-columns: minmax(0, 1fr); } .chart-panel { position: static; } }
 @media (max-width: 40rem) { main { padding: 0 16px; } .masthead, footer { padding-left: 16px; padding-right: 16px; } }
 .card dd.word { font-family: var(--sans); }
+
+.phone-chart-key { display: none; }
+
+@media (max-width: 40rem) {
+  .chart text:not(.threshold-label) { display: none; }
+  .chart .threshold-label { font-size: 24px; }
+  .phone-chart-key { display: grid; gap: 0.5rem; font-size: 0.875rem; }
+  .phone-chart-key p { margin: 0; }
+  .phone-chart-key .seed-key { border-inline-start: 3px solid #1eadad; padding-inline-start: 0.6rem; }
+  .phone-chart-key .target-key { border-inline-start: 3px dashed #d9b46a; padding-inline-start: 0.6rem; }
+}
