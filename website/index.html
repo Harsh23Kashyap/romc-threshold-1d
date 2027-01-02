@@ -6,6 +6,7 @@
   <meta name="color-scheme" content="dark">
   <title>ROMC in ELFI: what a lower threshold does to the 1D posterior</title>
   <meta name="description" content="An independent rerun of the 1D ROMC example in ELFI and a test of a lower acceptance threshold, with a seed inspector.">
+<style>.opening-jump{display:inline-flex;align-items:center;min-height:44px;font-weight:600;text-underline-offset:0.2em}</style>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -16,6 +17,7 @@
     <section class="lead" aria-labelledby="q">
       <div class="lead-text">
         <h1 id="q">Does a tighter ROMC threshold improve the posterior estimate?</h1>
+          <p><a class="opening-jump" href="#inspector">Inspect one seed at both thresholds</a></p>
       <p><strong>The tighter threshold moved the estimate farther from the exact posterior on all 24 paired seeds in this one-dimensional test.</strong></p>
         <p class="sub">ROMC turns likelihood-free inference into many small optimisation problems and keeps a box of parameters around each solution that lands within a distance threshold, eps, of the observed data. The paper shows this on a 1D example with a known posterior. We reran that example, then lowered eps.</p>
 
@@ -25,7 +27,6 @@
         <h2>Our test: lowering the threshold from eps 0.75 to eps 0.25</h2>
         <p class="finding">The posterior moved further from the truth, not closer. The mean paired change in JS distance was <strong class="fig">+0.0562</strong> (95% interval 0.0537 to 0.0587), and 0 of 24 seeds improved.</p>
         <p>Control beside it, same 24 seeds: mean JS distance 0.0301 at eps 0.75 and 0.0863 at eps 0.25. The clean rerun did not match under the registered rule; see the rerun section.</p>
-        <p class="action"><a href="#inspector">Inspect one seed at both thresholds</a></p>
       </div>
       <figure class="chart-panel" aria-labelledby="chart-cap">
         <div id="chart" class="chart"></div>
@@ -39,7 +40,7 @@
       <button id="retry" type="button">Retry</button>
     </div>
 
-    <section id="inspector" class="inspector" aria-labelledby="insp-h">
+    <section id="inspector" tabindex="-1" class="inspector" aria-labelledby="insp-h">
       <h2 id="insp-h">Seed inspector: one seed at both thresholds</h2>
       <p class="muted">Pick a seed from the sealed run. Each seed is one fresh ROMC fit per threshold. Values come from the validated results file, unrounded in the export.</p>
       <div id="app" hidden></div>
